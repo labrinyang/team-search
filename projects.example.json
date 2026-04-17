@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Saturn Credit",
+    "description": "yield-bearing stablecoin protocol backed by Strategy STRC digital credit"
+  },
+  {
+    "name": "Eigenlayer",
+    "description": "restaking protocol on Ethereum"
+  },
+  {
+    "name": "Hyperliquid",
+    "description": "perpetual futures DEX with on-chain order book"
+  }
+]
